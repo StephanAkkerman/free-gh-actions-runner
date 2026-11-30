@@ -3,6 +3,12 @@
 Deploys an Always Free Oracle Cloud Ampere A1 (`VM.Standard.A1.Flex`, 4 OCPUs, 24 GB RAM, 100 GB boot disk) self-hosted GitHub Actions Runner for a GitHub Organization.
 
 ## Prerequisites
+1. **Oracle Account Setup**:
+- Start by [signing up for Oracle Cloud](https://signup.cloud.oracle.com/) if you have not yet done it.
+- Set a Home Region as close as possible, I am from the Netherlands, so I will select `Netherlands Northwest (Amsterdam)` </br> <img src="https://github.com/StephanAkkerman/minecraft-server-guide/blob/main/img/image.png" width="700">
+- Add your Payment / Identity Verification </br> <img src="https://github.com/StephanAkkerman/minecraft-server-guide/blob/main/img/image-1.png" width="600">
+- After filling in all the details, you will get the following pop-up. You can only fill in a credit card that is not single-use. </br> <img src="https://github.com/StephanAkkerman/minecraft-server-guide/blob/main/img/image-2.png" width="500">
+- $1 will be reserved from your credit card, but you will instantly get it back
 
 1. **Oracle Cloud API Key**:
    - In OCI Console -> **Profile (top right)** -> **User settings** -> **Tokens and keys** -> **API keys** -> **Add API key**.
@@ -16,7 +22,7 @@ Deploys an Always Free Oracle Cloud Ampere A1 (`VM.Standard.A1.Flex`, 4 OCPUs, 2
         ```tf
         private_key_path = "C:/Users/YourUsername/.oci/oci_api_key.pem"
         ```
-2. **GitHub Fine-Grained PAT**:
+1. **GitHub Fine-Grained PAT**:
    - Go to **GitHub Settings** -> **Developer settings** -> **Personal access tokens** -> [**Fine-grained tokens**](https://github.com/settings/personal-access-tokens).
    - Set **Resource owner** to your GitHub Organization.
    - Under **Permissions** -> **Organization permissions**, set **Self-hosted runners** to **Read and write**.
